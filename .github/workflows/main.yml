@@ -5,7 +5,9 @@ on:
       - main
 jobs:
   example-job:
-    runs-on: ubuntu-lates
+    runs-on: ubuntu-latest
     steps:
       - name: Print Hello World
         run: echo "Hello world!"
+      - name: checkout
+        uses: actions/checkout@v5.0.0
