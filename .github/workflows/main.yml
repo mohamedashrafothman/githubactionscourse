@@ -1,0 +1,11 @@
+name: First workflow
+on:
+  push:
+    branches:
+      - main
+jobs:
+  example-job:
+    runs-on: ubuntu-lates
+    steps:
+      - name: Print Hello World
+        run: echo "Hello world!"
