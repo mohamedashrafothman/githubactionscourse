@@ -9,5 +9,7 @@ jobs:
     steps:
       - name: Print Hello World
         run: echo "Hello world!"
-      - name: checkout
+      - name: Checkout
         uses: actions/checkout@v5.0.0
+      - name: List repository files
+        run: ls -la
